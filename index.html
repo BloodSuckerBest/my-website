@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>大哥的个人网站</title>
+    <!-- Font Awesome 图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 头部导航 -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">大哥的个人空间</div>
+            <ul class="nav-links">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#about">关于</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#experience">经历</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </nav>
+    </header>
+
+    <!-- 首页区域 -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="avatar-container">
+                <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=大哥" alt="头像" class="avatar">
+            </div>
+            <h1 class="hero-title">你好，我是<span class="highlight">大哥</span></h1>
+            <p class="hero-subtitle">全栈开发者 | 技术爱好者 | 终身学习者</p>
+            
+            <!-- 社交链接组件 -->
+            <div class="social-links">
+                <a href="https://github.com/BloodSuckerBest" target="_blank" class="social-btn github">
+                    <i class="fab fa-github"></i>
+                </a>
+                <a href="#" class="social-btn wechat">
+                    <i class="fab fa-weixin"></i>
+                </a>
+                <a href="mailto:example@email.com" class="social-btn email">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#" target="_blank" class="social-btn linkedin">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-user"></i> 关于我
+            </h2>
+            <div class="about-content">
+                <p>热爱编程，喜欢探索新技术。专注于构建优雅、高效的解决方案。</p>
+                <p>相信代码可以改变世界，持续学习是成长的唯一路径。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能区域 -->
+    <section id="skills" class="section skills">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-tools"></i> 技能栈
+            </h2>
+            
+            <!-- 技能标签组件 -->
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h3><i class="fas fa-code"></i> 编程语言</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag java"><i class="fab fa-java"></i> Java</span>
+                        <span class="skill-tag javascript"><i class="fab fa-js"></i> JavaScript</span>
+                        <span class="skill-tag python"><i class="fab fa-python"></i> Python</span>
+                        <span class="skill-tag typescript"><i class="fas fa-code"></i> TypeScript</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-layer-group"></i> 前端框架</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag vue"><i class="fab fa-vuejs"></i> Vue.js</span>
+                        <span class="skill-tag react"><i class="fab fa-react"></i> React</span>
+                        <span class="skill-tag html"><i class="fab fa-html5"></i> HTML5</span>
+                        <span class="skill-tag css"><i class="fab fa-css3-alt"></i> CSS3</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-server"></i> 后端技术</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag spring"><i class="fas fa-leaf"></i> Spring Boot</span>
+                        <span class="skill-tag nodejs"><i class="fab fa-node-js"></i> Node.js</span>
+                        <span class="skill-tag docker"><i class="fab fa-docker"></i> Docker</span>
+                        <span class="skill-tag kubernetes"><i class="fas fa-dharmachakra"></i> Kubernetes</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-database"></i> 数据库</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag mysql"><i class="fas fa-database"></i> MySQL</span>
+                        <span class="skill-tag redis"><i class="fas fa-cube"></i> Redis</span>
+                        <span class="skill-tag mongodb"><i class="fas fa-leaf"></i> MongoDB</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3><i class="fas fa-tools"></i> 开发工具</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag git"><i class="fab fa-git-alt"></i> Git</span>
+                        <span class="skill-tag linux"><i class="fab fa-linux"></i> Linux</span>
+                        <span class="skill-tag vscode"><i class="fas fa-code"></i> VS Code</span>
+                        <span class="skill-tag idea"><i class="fas fa-desktop"></i> IntelliJ IDEA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 工作经历 -->
+    <section id="experience" class="section experience">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-briefcase"></i> 工作经历
+            </h2>
+            
+            <!-- 时间线组件 -->
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2023 - 至今</span>
+                        <h3>高级软件工程师</h3>
+                        <p class="timeline-company">某某科技有限公司</p>
+                        <p class="timeline-description">
+                            负责核心系统架构设计与开发，带领团队完成多个重要项目交付。
+                            优化系统性能，提升用户体验。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2021 - 2023</span>
+                        <h3>软件工程师</h3>
+                        <p class="timeline-company">某某互联网公司</p>
+                        <p class="timeline-description">
+                            参与微服务架构开发，负责后端 API 设计与实现。
+                            使用 Spring Boot、Vue.js 等技术栈完成多个项目。
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">2019 - 2021</span>
+                        <h3>初级开发工程师</h3>
+                        <p class="timeline-company">某某创业公司</p>
+                        <p class="timeline-description">
+                            参与产品开发与维护，学习并实践敏捷开发流程。
+                            积累了扎实的技术基础和团队协作经验。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="section projects">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-folder-open"></i> 项目展示
+            </h2>
+            
+            <div class="projects-grid">
+                <!-- 项目卡片 1 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>电商平台系统</h3>
+                        <p>基于 Spring Boot + Vue 的全栈电商系统，支持商品管理、订单处理、支付集成等功能。</p>
+                        <div class="project-tags">
+                            <span>Spring Boot</span>
+                            <span>Vue.js</span>
+                            <span>MySQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 项目卡片 2 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>移动端应用</h3>
+                        <p>跨平台移动应用，使用 React Native 开发，提供流畅的用户体验。</p>
+                        <div class="project-tags">
+                            <span>React Native</span>
+                            <span>Redux</span>
+                            <span>REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 项目卡片 3 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>数据分析平台</h3>
+                        <p>数据可视化分析平台，支持多维度数据分析和报表生成。</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>D3.js</span>
+                            <span>PostgreSQL</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 项目卡片 4 -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="project-info">
+                        <h3>智能助手</h3>
+                        <p>基于 AI 的智能助手应用，提供自动化任务和智能问答功能。</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>TensorFlow</span>
+                            <span>FastAPI</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
+                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 博客列表 -->
+    <section id="blog" class="section blog">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-pen-fancy"></i> 技术博客
+            </h2>
+            
+            <div class="blog-list">
+                <article class="blog-item">
+                    <div class="blog-date">
+                        <span class="day">15</span>
+                        <span class="month">6 月</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>深入理解 Vue 3 组合式 API</h3>
+                        <p>探索 Vue 3 组合式 API 的核心概念和最佳实践，提升代码组织性和可维护性。</p>
+                        <div class="blog-tags">
+                            <span>Vue.js</span>
+                            <span>前端</span>
+                        </div>
+                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-item">
+                    <div class="blog-date">
+                        <span class="day">08</span>
+                        <span class="month">6 月</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Spring Boot 微服务架构实践</h3>
+                        <p>分享微服务架构设计经验，包括服务拆分、通信机制和部署策略。</p>
+                        <div class="blog-tags">
+                            <span>Spring Boot</span>
+                            <span>微服务</span>
+                        </div>
+                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-item">
+                    <div class="blog-date">
+                        <span class="day">01</span>
+                        <span class="month">6 月</span>
+                        <span class="year">2024</span>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Docker 容器化部署指南</h3>
+                        <p>从零开始学习 Docker，掌握容器化部署的核心技能和最佳实践。</p>
+                        <div class="blog-tags">
+                            <span>Docker</span>
+                            <span>DevOps</span>
+                        </div>
+                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我 -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-envelope"></i> 联系我
+            </h2>
+            
+            <div class="contact-content">
+                <!-- 联系按钮组件 -->
+                <div class="contact-buttons">
+                    <a href="mailto:example@email.com" class="contact-btn email">
+                        <i class="fas fa-envelope"></i>
+                        <span>发送邮件</span>
+                    </a>
+                    <a href="https://github.com/BloodSuckerBest" target="_blank" class="contact-btn github">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="#" class="contact-btn wechat">
+                        <i class="fab fa-weixin"></i>
+                        <span>微信</span>
+                    </a>
+                </div>
+                
+                <!-- 留言表单 -->
+                <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="你的名字" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="你的邮箱" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="留言内容" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <i class="fas fa-paper-plane"></i> 发送消息
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 大哥的个人网站。All rights reserved.</p>
+            <div class="footer-links">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 移动端菜单按钮 -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
