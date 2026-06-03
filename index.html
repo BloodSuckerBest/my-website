@@ -3,8 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>大哥的个人网站</title>
-    <!-- Font Awesome 图标 -->
+    <title>大哥的家庭相册</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -12,388 +11,385 @@
     <!-- 头部导航 -->
     <header class="header">
         <nav class="nav">
-            <div class="logo">大哥的个人空间</div>
+            <div class="logo">
+                <i class="fas fa-images"></i> 大哥的家庭相册
+            </div>
             <ul class="nav-links">
-                <li><a href="#home">首页</a></li>
-                <li><a href="#about">关于</a></li>
-                <li><a href="#skills">技能</a></li>
-                <li><a href="#experience">经历</a></li>
-                <li><a href="#projects">项目</a></li>
-                <li><a href="#contact">联系</a></li>
+                <li><a href="#home" class="active">首页</a></li>
+                <li><a href="#gallery">相册</a></li>
+                <li><a href="#favorites">收藏</a></li>
+                <li><a href="#upload">上传</a></li>
             </ul>
-            <button class="theme-toggle" id="themeToggle">
-                <i class="fas fa-moon"></i>
-            </button>
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="upload-btn" id="uploadBtn">
+                    <i class="fas fa-upload"></i> 上传照片
+                </button>
+            </div>
         </nav>
     </header>
 
     <!-- 首页区域 -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <div class="avatar-container">
-                <img src="https://api.dicebear.com/9.x/avataaars/svg?seed=大哥" alt="头像" class="avatar">
+            <h1 class="hero-title">记录美好时光 📸</h1>
+            <p class="hero-subtitle">珍藏每一个温馨瞬间，与家人共享美好回忆</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <i class="fas fa-images"></i>
+                    <span class="stat-number" id="totalPhotos">0</span>
+                    <span class="stat-label">张照片</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-folder"></i>
+                    <span class="stat-number" id="totalAlbums">0</span>
+                    <span class="stat-label">个相册</span>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-heart"></i>
+                    <span class="stat-number" id="totalFavorites">0</span>
+                    <span class="stat-label">个收藏</span>
+                </div>
             </div>
-            <h1 class="hero-title">你好，我是<span class="highlight">大哥</span></h1>
-            <p class="hero-subtitle">全栈开发者 | 技术爱好者 | 终身学习者</p>
-            
-            <!-- 社交链接组件 -->
-            <div class="social-links">
-                <a href="https://github.com/BloodSuckerBest" target="_blank" class="social-btn github">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="#" class="social-btn wechat">
-                    <i class="fab fa-weixin"></i>
-                </a>
-                <a href="mailto:example@email.com" class="social-btn email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-                <a href="#" target="_blank" class="social-btn linkedin">
-                    <i class="fab fa-linkedin-in"></i>
-                </a>
-            </div>
-        </div>
-        <div class="scroll-indicator">
-            <i class="fas fa-chevron-down"></i>
+            <a href="#gallery" class="cta-btn">
+                <i class="fas fa-arrow-down"></i> 浏览相册
+            </a>
         </div>
     </section>
 
-    <!-- 关于我 -->
-    <section id="about" class="section about">
+    <!-- 相册分类 -->
+    <section class="album-categories">
         <div class="container">
-            <h2 class="section-title">
-                <i class="fas fa-user"></i> 关于我
-            </h2>
-            <div class="about-content">
-                <p>热爱编程，喜欢探索新技术。专注于构建优雅、高效的解决方案。</p>
-                <p>相信代码可以改变世界，持续学习是成长的唯一路径。</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- 技能区域 -->
-    <section id="skills" class="section skills">
-        <div class="container">
-            <h2 class="section-title">
-                <i class="fas fa-tools"></i> 技能栈
-            </h2>
-            
-            <!-- 技能标签组件 -->
-            <div class="skills-container">
-                <div class="skill-category">
-                    <h3><i class="fas fa-code"></i> 编程语言</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag java"><i class="fab fa-java"></i> Java</span>
-                        <span class="skill-tag javascript"><i class="fab fa-js"></i> JavaScript</span>
-                        <span class="skill-tag python"><i class="fab fa-python"></i> Python</span>
-                        <span class="skill-tag typescript"><i class="fas fa-code"></i> TypeScript</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-layer-group"></i> 前端框架</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag vue"><i class="fab fa-vuejs"></i> Vue.js</span>
-                        <span class="skill-tag react"><i class="fab fa-react"></i> React</span>
-                        <span class="skill-tag html"><i class="fab fa-html5"></i> HTML5</span>
-                        <span class="skill-tag css"><i class="fab fa-css3-alt"></i> CSS3</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-server"></i> 后端技术</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag spring"><i class="fas fa-leaf"></i> Spring Boot</span>
-                        <span class="skill-tag nodejs"><i class="fab fa-node-js"></i> Node.js</span>
-                        <span class="skill-tag docker"><i class="fab fa-docker"></i> Docker</span>
-                        <span class="skill-tag kubernetes"><i class="fas fa-dharmachakra"></i> Kubernetes</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-database"></i> 数据库</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag mysql"><i class="fas fa-database"></i> MySQL</span>
-                        <span class="skill-tag redis"><i class="fas fa-cube"></i> Redis</span>
-                        <span class="skill-tag mongodb"><i class="fas fa-leaf"></i> MongoDB</span>
-                    </div>
-                </div>
-                
-                <div class="skill-category">
-                    <h3><i class="fas fa-tools"></i> 开发工具</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag git"><i class="fab fa-git-alt"></i> Git</span>
-                        <span class="skill-tag linux"><i class="fab fa-linux"></i> Linux</span>
-                        <span class="skill-tag vscode"><i class="fas fa-code"></i> VS Code</span>
-                        <span class="skill-tag idea"><i class="fas fa-desktop"></i> IntelliJ IDEA</span>
-                    </div>
-                </div>
+            <div class="category-filter">
+                <button class="filter-btn active" data-filter="all">
+                    <i class="fas fa-th"></i> 全部
+                </button>
+                <button class="filter-btn" data-filter="family">
+                    <i class="fas fa-users"></i> 家人
+                </button>
+                <button class="filter-btn" data-filter="travel">
+                    <i class="fas fa-plane"></i> 旅行
+                </button>
+                <button class="filter-btn" data-filter="celebration">
+                    <i class="fas fa-birthday-cake"></i> 庆祝
+                </button>
+                <button class="filter-btn" data-filter="daily">
+                    <i class="fas fa-camera"></i> 日常
+                </button>
+                <button class="filter-btn" data-filter="pets">
+                    <i class="fas fa-paw"></i> 宠物
+                </button>
             </div>
         </div>
     </section>
 
-    <!-- 工作经历 -->
-    <section id="experience" class="section experience">
+    <!-- 相册展示 -->
+    <section id="gallery" class="gallery-section">
         <div class="container">
             <h2 class="section-title">
-                <i class="fas fa-briefcase"></i> 工作经历
+                <i class="fas fa-images"></i> 家庭相册
             </h2>
             
-            <!-- 时间线组件 -->
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2023 - 至今</span>
-                        <h3>高级软件工程师</h3>
-                        <p class="timeline-company">某某科技有限公司</p>
-                        <p class="timeline-description">
-                            负责核心系统架构设计与开发，带领团队完成多个重要项目交付。
-                            优化系统性能，提升用户体验。
-                        </p>
+            <!-- 相册网格 -->
+            <div class="photo-grid" id="photoGrid">
+                <!-- 照片卡片 1 -->
+                <div class="photo-card" data-category="family">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1511895426328-dc8714191300?w=600" alt="家庭聚会" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>家庭聚会</h3>
+                                <p>2024 年春节全家福</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-02-10</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2021 - 2023</span>
-                        <h3>软件工程师</h3>
-                        <p class="timeline-company">某某互联网公司</p>
-                        <p class="timeline-description">
-                            参与微服务架构开发，负责后端 API 设计与实现。
-                            使用 Spring Boot、Vue.js 等技术栈完成多个项目。
-                        </p>
+
+                <!-- 照片卡片 2 -->
+                <div class="photo-card" data-category="travel">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=600" alt="瑞士旅行" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>瑞士旅行</h3>
+                                <p>阿尔卑斯山美景</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-07-15</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                
-                <div class="timeline-item">
-                    <div class="timeline-dot"></div>
-                    <div class="timeline-content">
-                        <span class="timeline-date">2019 - 2021</span>
-                        <h3>初级开发工程师</h3>
-                        <p class="timeline-company">某某创业公司</p>
-                        <p class="timeline-description">
-                            参与产品开发与维护，学习并实践敏捷开发流程。
-                            积累了扎实的技术基础和团队协作经验。
-                        </p>
+
+                <!-- 照片卡片 3 -->
+                <div class="photo-card" data-category="celebration">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de3c9da59af7?w=600" alt="生日派对" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>生日派对</h3>
+                                <p>妈妈的 60 岁生日</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-05-20</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
                     </div>
                 </div>
+
+                <!-- 照片卡片 4 -->
+                <div class="photo-card" data-category="daily">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745a30bf?w=600" alt="周末早餐" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>周末早餐</h3>
+                                <p>一家人一起吃早餐</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-08-03</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 照片卡片 5 -->
+                <div class="photo-card" data-category="pets">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1587300003388-59208cc962cb?w=600" alt="狗狗玩耍" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>狗狗玩耍</h3>
+                                <p>小金毛在公园</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-06-12</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 照片卡片 6 -->
+                <div class="photo-card" data-category="travel">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600" alt="海边度假" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>海边度假</h3>
+                                <p>三亚海滩日落</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-01-28</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 照片卡片 7 -->
+                <div class="photo-card" data-category="family">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1542037104857-ffbb0b9155fb?w=600" alt="爷爷奶奶" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>爷爷奶奶</h3>
+                                <p>回老家看望长辈</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-10-01</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 照片卡片 8 -->
+                <div class="photo-card" data-category="celebration">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=600" alt="新年庆祝" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>新年庆祝</h3>
+                                <p>2024 年新年快乐</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-01-01</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 照片卡片 9 -->
+                <div class="photo-card" data-category="daily">
+                    <div class="photo-wrapper">
+                        <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600" alt="朋友聚会" loading="lazy">
+                        <div class="photo-overlay">
+                            <div class="photo-info">
+                                <h3>朋友聚会</h3>
+                                <p>老同学重聚</p>
+                                <span class="photo-date"><i class="fas fa-calendar"></i> 2024-09-15</span>
+                            </div>
+                            <div class="photo-actions">
+                                <button class="action-btn favorite" title="收藏">
+                                    <i class="far fa-heart"></i>
+                                </button>
+                                <button class="action-btn download" title="下载">
+                                    <i class="fas fa-download"></i>
+                                </button>
+                                <button class="action-btn view" title="查看大图">
+                                    <i class="fas fa-expand"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 加载更多 -->
+            <div class="load-more">
+                <button class="load-more-btn" id="loadMoreBtn">
+                    <i class="fas fa-plus"></i> 加载更多
+                </button>
             </div>
         </div>
     </section>
 
-    <!-- 项目展示 -->
-    <section id="projects" class="section projects">
+    <!-- 收藏区域 -->
+    <section id="favorites" class="favorites-section">
         <div class="container">
             <h2 class="section-title">
-                <i class="fas fa-folder-open"></i> 项目展示
+                <i class="fas fa-heart"></i> 我的收藏
             </h2>
-            
-            <div class="projects-grid">
-                <!-- 项目卡片 1 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>电商平台系统</h3>
-                        <p>基于 Spring Boot + Vue 的全栈电商系统，支持商品管理、订单处理、支付集成等功能。</p>
-                        <div class="project-tags">
-                            <span>Spring Boot</span>
-                            <span>Vue.js</span>
-                            <span>MySQL</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- 项目卡片 2 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-mobile-alt"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>移动端应用</h3>
-                        <p>跨平台移动应用，使用 React Native 开发，提供流畅的用户体验。</p>
-                        <div class="project-tags">
-                            <span>React Native</span>
-                            <span>Redux</span>
-                            <span>REST API</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- 项目卡片 3 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-chart-line"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>数据分析平台</h3>
-                        <p>数据可视化分析平台，支持多维度数据分析和报表生成。</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>D3.js</span>
-                            <span>PostgreSQL</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
-                        </div>
-                    </div>
-                </div>
-                
-                <!-- 项目卡片 4 -->
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <div class="project-info">
-                        <h3>智能助手</h3>
-                        <p>基于 AI 的智能助手应用，提供自动化任务和智能问答功能。</p>
-                        <div class="project-tags">
-                            <span>Python</span>
-                            <span>TensorFlow</span>
-                            <span>FastAPI</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" target="_blank"><i class="fab fa-github"></i> 代码</a>
-                            <a href="#" target="_blank"><i class="fas fa-external-link-alt"></i> 演示</a>
-                        </div>
-                    </div>
-                </div>
+            <div class="favorites-grid" id="favoritesGrid">
+                <p class="empty-message">还没有收藏的照片，点击照片上的 ❤️ 收藏吧！</p>
             </div>
         </div>
     </section>
 
-    <!-- 博客列表 -->
-    <section id="blog" class="section blog">
+    <!-- 上传区域 -->
+    <section id="upload" class="upload-section">
         <div class="container">
             <h2 class="section-title">
-                <i class="fas fa-pen-fancy"></i> 技术博客
+                <i class="fas fa-upload"></i> 上传照片
             </h2>
-            
-            <div class="blog-list">
-                <article class="blog-item">
-                    <div class="blog-date">
-                        <span class="day">15</span>
-                        <span class="month">6 月</span>
-                        <span class="year">2024</span>
-                    </div>
-                    <div class="blog-content">
-                        <h3>深入理解 Vue 3 组合式 API</h3>
-                        <p>探索 Vue 3 组合式 API 的核心概念和最佳实践，提升代码组织性和可维护性。</p>
-                        <div class="blog-tags">
-                            <span>Vue.js</span>
-                            <span>前端</span>
-                        </div>
-                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                
-                <article class="blog-item">
-                    <div class="blog-date">
-                        <span class="day">08</span>
-                        <span class="month">6 月</span>
-                        <span class="year">2024</span>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Spring Boot 微服务架构实践</h3>
-                        <p>分享微服务架构设计经验，包括服务拆分、通信机制和部署策略。</p>
-                        <div class="blog-tags">
-                            <span>Spring Boot</span>
-                            <span>微服务</span>
-                        </div>
-                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
-                
-                <article class="blog-item">
-                    <div class="blog-date">
-                        <span class="day">01</span>
-                        <span class="month">6 月</span>
-                        <span class="year">2024</span>
-                    </div>
-                    <div class="blog-content">
-                        <h3>Docker 容器化部署指南</h3>
-                        <p>从零开始学习 Docker，掌握容器化部署的核心技能和最佳实践。</p>
-                        <div class="blog-tags">
-                            <span>Docker</span>
-                            <span>DevOps</span>
-                        </div>
-                        <a href="#" class="read-more">阅读全文 <i class="fas fa-arrow-right"></i></a>
-                    </div>
-                </article>
+            <div class="upload-area" id="uploadArea">
+                <i class="fas fa-cloud-upload-alt"></i>
+                <h3>拖拽照片到此处</h3>
+                <p>或点击选择文件</p>
+                <p class="upload-hint">支持 JPG、PNG、GIF 格式，单张最大 10MB</p>
+                <input type="file" id="fileInput" accept="image/*" multiple hidden>
             </div>
+            <div class="upload-preview" id="uploadPreview"></div>
         </div>
     </section>
 
-    <!-- 联系我 -->
-    <section id="contact" class="section contact">
-        <div class="container">
-            <h2 class="section-title">
-                <i class="fas fa-envelope"></i> 联系我
-            </h2>
-            
-            <div class="contact-content">
-                <!-- 联系按钮组件 -->
-                <div class="contact-buttons">
-                    <a href="mailto:example@email.com" class="contact-btn email">
-                        <i class="fas fa-envelope"></i>
-                        <span>发送邮件</span>
-                    </a>
-                    <a href="https://github.com/BloodSuckerBest" target="_blank" class="contact-btn github">
-                        <i class="fab fa-github"></i>
-                        <span>GitHub</span>
-                    </a>
-                    <a href="#" class="contact-btn wechat">
-                        <i class="fab fa-weixin"></i>
-                        <span>微信</span>
-                    </a>
-                </div>
-                
-                <!-- 留言表单 -->
-                <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
-                    <div class="form-group">
-                        <input type="text" name="name" placeholder="你的名字" required>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" name="email" placeholder="你的邮箱" required>
-                    </div>
-                    <div class="form-group">
-                        <textarea name="message" rows="5" placeholder="留言内容" required></textarea>
-                    </div>
-                    <button type="submit" class="submit-btn">
-                        <i class="fas fa-paper-plane"></i> 发送消息
-                    </button>
-                </form>
-            </div>
+    <!-- 灯箱查看器 -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" id="lightboxClose">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="lightbox-nav prev" id="lightboxPrev">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="lightbox-nav next" id="lightboxNext">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
         </div>
-    </section>
+        <div class="lightbox-info" id="lightboxInfo">
+            <h3 id="lightboxTitle"></h3>
+            <p id="lightboxDesc"></p>
+            <span id="lightboxDate"></span>
+        </div>
+    </div>
 
     <!-- 页脚 -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; 2024 大哥的个人网站。All rights reserved.</p>
+            <p>&copy; 2024 大哥的家庭相册。珍藏每一个美好瞬间 ❤️</p>
             <div class="footer-links">
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-weixin"></i></a>
-                <a href="#"><i class="fas fa-envelope"></i></a>
+                <a href="#"><i class="fas fa-home"></i></a>
+                <a href="#"><i class="fas fa-images"></i></a>
+                <a href="#"><i class="fas fa-cog"></i></a>
             </div>
         </div>
     </footer>
-
-    <!-- 移动端菜单按钮 -->
-    <button class="mobile-menu-btn" id="mobileMenuBtn">
-        <i class="fas fa-bars"></i>
-    </button>
 
     <script src="script.js"></script>
 </body>

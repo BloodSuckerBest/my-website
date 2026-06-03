@@ -1,0 +1,12 @@
+# Netlify 配置文件
+# 用于一键部署到 Netlify
+
+[build]
+  # 如果没有构建过程，可以直接发布
+  publish = "."
+  command = "echo 'No build required - static site'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
